@@ -2179,8 +2179,10 @@
         .research-tab:focus-visible{outline:2px solid var(--blue);outline-offset:5px}
         .rt-media{display:block;overflow:hidden;border:1px solid var(--border);background:#f4eee2;transition:border-color 0.3s var(--ease),transform 0.25s var(--ease)}
         .rt-media img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;transition:transform 0.6s var(--ease)}
+        @media(hover:hover){
         .research-tab:hover .rt-media{border-color:var(--text-faint)}
         .research-tab:hover .rt-media img{transform:scale(1.02)}
+        }
         .research-tab:active .rt-media{transform:scale(0.985)}
         .research-tab[aria-selected="true"] .rt-media{border-color:var(--text-dark)}
         .rt-label{display:block;padding-top:11px}
