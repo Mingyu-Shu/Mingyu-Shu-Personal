@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" role="img" aria-label="An atom with three orbital paths">
+  <rect width="900" height="600" fill="#f4eee2"/>
+  <circle cx="450" cy="300" r="244" fill="#ece5d5" opacity="0.55"/>
+  <g fill="none" stroke="#2f2b26" stroke-width="4">
+    <ellipse cx="450" cy="300" rx="250" ry="95"/>
+    <ellipse cx="450" cy="300" rx="250" ry="95" transform="rotate(60 450 300)"/>
+    <ellipse cx="450" cy="300" rx="250" ry="95" transform="rotate(-60 450 300)"/>
+  </g>
+  <circle cx="450" cy="300" r="27" fill="#2f2b26"/>
+  <g fill="#8c2f39">
+    <circle cx="656" cy="354" r="9"/>
+    <circle cx="303" cy="173" r="9"/>
+    <circle cx="487" cy="415" r="9"/>
+  </g>
+</svg>
