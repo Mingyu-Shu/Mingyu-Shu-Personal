@@ -1,25 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" role="img" aria-label="A microchip with circuit traces">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" role="img" aria-label="A computer terminal with a command prompt">
   <rect width="900" height="600" fill="#f4eee2"/>
-  <circle cx="450" cy="300" r="250" fill="#ece5d5" opacity="0.6"/>
-  <g fill="none" stroke="#2f2b26" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="320" y="190" width="260" height="220" rx="16" fill="#f8f4ea"/>
-    <rect x="372" y="242" width="156" height="116" rx="6"/>
-    <path d="M360 190v-34M400 190v-34M440 190v-34M480 190v-34M520 190v-34M560 190v-34"/>
-    <path d="M360 410v34M400 410v34M440 410v34M480 410v34M520 410v34M560 410v34"/>
-    <path d="M320 230h-34M320 270h-34M320 310h-34M320 350h-34M320 390h-34"/>
-    <path d="M580 230h34M580 270h34M580 310h34M580 350h34M580 390h34"/>
-    <path d="M360 156v-44h-110"/>
-    <path d="M560 156V96h120"/>
-    <path d="M400 444v56h-100"/>
-    <path d="M286 270h-46v-70"/>
-    <path d="M580 390h80v50" stroke="#8c2f39"/>
-    <circle cx="450" cy="300" r="17"/>
+  <circle cx="450" cy="300" r="268" fill="#ece5d5" opacity="0.55"/>
+  <rect x="240" y="106" width="420" height="288" rx="28" fill="#f8f4ea" stroke="#2f2b26" stroke-width="5"/>
+  <rect x="266" y="132" width="368" height="212" rx="6" fill="none" stroke="#2f2b26" stroke-width="5"/>
+  <g stroke="#8a8578" stroke-width="4" stroke-linecap="round" opacity="0.55">
+    <path d="M336 176h132"/>
+    <path d="M336 198h88"/>
   </g>
-  <g fill="#2f2b26">
-    <circle cx="250" cy="112" r="6"/>
-    <circle cx="680" cy="96" r="6"/>
-    <circle cx="300" cy="500" r="6"/>
-    <circle cx="240" cy="200" r="6"/>
+  <g fill="none" stroke="#2f2b26" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M336 222l28 28-28 28"/>
+    <path d="M426 394h48l16 42h-80z"/>
   </g>
-  <circle cx="660" cy="440" r="6" fill="#8c2f39"/>
+  <rect x="380" y="224" width="30" height="52" fill="#8c2f39"/>
+  <ellipse cx="450" cy="446" rx="88" ry="11" fill="#ddd4c2" stroke="#2f2b26" stroke-width="4"/>
 </svg>
