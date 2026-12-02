@@ -2177,11 +2177,31 @@
         .pub-actions{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px;margin:12px 0 4px}
         .pub-actions .abs-toggle{margin-top:0}
         .paper-award{font-weight:700;font-style:normal;color:var(--accent)}
+        /* ---------- Research tabs ---------- */
+        .research-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:4px 0 0}
+        .research-tab{display:flex;flex-direction:column;align-items:stretch;gap:6px;padding:20px 22px 18px;background:var(--bg-card);border:1px solid var(--border);border-radius:8px;font-family:inherit;font-size:inherit;line-height:inherit;color:inherit;text-align:left;cursor:pointer;transition:background 0.3s var(--ease),border-color 0.3s var(--ease),transform 0.3s var(--ease)}
+        .research-tab:hover{background:var(--bg-warm);border-color:var(--text-faint);transform:translateY(-2px)}
+        .research-tab[aria-selected="true"]{background:var(--bg-warm);border-color:var(--accent)}
+        .research-tab:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+        .rt-top{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+        .rt-index{font-family:'Cormorant Garamond',Georgia,'Times New Roman',serif;font-size:0.86rem;font-style:italic;color:var(--text-faint)}
+        .rt-arrow{font-size:0.95rem;color:var(--text-faint);opacity:0.45;transition:color 0.3s var(--ease),opacity 0.3s var(--ease),transform 0.3s var(--ease)}
+        .research-tab[aria-selected="true"] .rt-arrow{color:var(--accent);opacity:1;transform:translateX(2px)}
+        .rt-name{font-family:'Cormorant Garamond',Georgia,'Times New Roman',serif;font-size:1.42rem;font-weight:600;color:var(--text-dark);line-height:1.2}
+        .rt-desc{font-size:0.8rem;color:var(--text-muted);line-height:1.6}
+        .research-panel[hidden]{display:none!important}
+        .research-panel{padding-top:34px}
+        .research-panel > .paper-section-head:first-child{margin-top:0}
+        .research-panel > .wip-blurb:first-child{margin-top:0}
+        .research-panel > .wip-blurb + .paper-section-head{margin-top:36px}
+        .research-panel:not([hidden]){animation:panelIn 0.45s var(--ease)}
+        @keyframes panelIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+        @media(max-width:760px){.research-tabs{grid-template-columns:1fr}.research-tab{padding:16px 18px 14px}.rt-name{font-size:1.28rem}}
     
   </style>
   <link rel="stylesheet" href="assets/css/theme.css">
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"Person","name":"Mingyu Shu","url":"https://mingyu-shu.github.io/Mingyu-Shu-Personal/","email":"mailto:shumingyu@foxmail.com","description":"Academic homepage of Mingyu Shu. Research in economic history, political science, development economics, and micro theory.","knowsAbout":["Economic History","Political Science","Development Economics","Micro Theory"],"sameAs":["https://scholar.google.com/citations?hl=en&user=v9sbN-gAAAAJ","https://github.com/Mingyu-Shu"]}
+  {"@context":"https://schema.org","@type":"Person","name":"Mingyu Shu","url":"https://mingyu-shu.github.io/Mingyu-Shu-Personal/","email":"mailto:shumingyu@foxmail.com","description":"Academic homepage of Mingyu Shu. Research in economic history, political science, development economics, and micro theory, with working interests in physics and computer science.","knowsAbout":["Economic History","Political Science","Development Economics","Micro Theory","Physics","Computer Science"],"sameAs":["https://scholar.google.com/citations?hl=en&user=v9sbN-gAAAAJ","https://github.com/Mingyu-Shu"]}
   </script>
 </head>
 <body id="top">
@@ -2231,8 +2251,13 @@
 <section class="page-section" id="research">
 <h2>Research</h2>
 <div class="container"><div style="padding-top:8px;">
-        <div class="paper-part-head" style="--part-accent:var(--gold);"><div class="paper-part-dot" style="background:var(--gold);"></div><div class="paper-part-info"><div class="paper-part-name">Economics</div></div></div>
+        <div class="research-tabs" role="tablist" aria-label="Research areas">
+        <button type="button" class="research-tab" role="tab" id="tab-economics" aria-controls="panel-economics" aria-selected="true"><span class="rt-top"><span class="rt-index">01</span><span class="rt-arrow" aria-hidden="true">&#8594;</span></span><span class="rt-name">Economics</span><span class="rt-desc">Economic history, political economy, development, and micro theory.</span></button>
+        <button type="button" class="research-tab" role="tab" id="tab-physics" aria-controls="panel-physics" aria-selected="false" tabindex="-1"><span class="rt-top"><span class="rt-index">02</span><span class="rt-arrow" aria-hidden="true">&#8594;</span></span><span class="rt-name">Physics</span><span class="rt-desc">Games and networks in physical systems, read with the tools of economics.</span></button>
+        <button type="button" class="research-tab" role="tab" id="tab-computer-science" aria-controls="panel-computer-science" aria-selected="false" tabindex="-1"><span class="rt-top"><span class="rt-index">03</span><span class="rt-arrow" aria-hidden="true">&#8594;</span></span><span class="rt-name">Computer Science</span><span class="rt-desc">Mechanism design in AI, protocols, and multi-agent systems.</span></button>
+        </div>
 
+        <div class="research-panel" id="panel-economics" role="tabpanel" aria-labelledby="tab-economics" tabindex="0">
         <div class="paper-section-head"><div class="paper-section-dot" style="background:var(--blue);"></div><div class="paper-section-name">Publications</div></div>
         <div class="paper-stack">
         <div class="paper-card st-pub"><div class="paper-main"><div class="paper-top"><span class="paper-num">01</span><span class="badge">Forthcoming (accepted November 2026) &middot; <span class="badge-venue">Cliometrica</span></span><span class="badge abs2">ABS 2</span><span class="casq">CAS Tier 1 Top</span></div><div class="paper-title">How to Achieve Technological Leapfrogging: Evidence from China's Self-Strengthening Movement</div><div class="paper-authors">with <a class="co-author" href="https://lfm097384.github.io/liufengming.me/" target="_blank" rel="noopener">Fengming Liu</a><span class="corr" title="Corresponding author">*</span><span class="co-affil">&nbsp;(University of Chicago)</span> and <span class="co-author">Shun Wang</span><span class="co-affil">&nbsp;(Anhui University)</span></div><div class="wip-blurb">Reading China's Self-Strengthening Movement as a playbook for how late developers compress the catch-up gap.</div><div class="pub-actions"><button type="button" class="abs-toggle link-button" aria-expanded="false" aria-controls="pres-10">Presented</button><a class="abs-toggle" href="self-strengthening.pdf" download="How to Achieve Technological Leapfrogging.pdf">PDF</a><button type="button" class="abs-toggle link-button" aria-expanded="false" aria-controls="abs-10">Abstract</button></div><div class="abs-body" id="pres-10">11th Quantitative History Annual Conference, Yantai, China</div><div class="abs-body" id="abs-10">How can late-industrializing economies accelerate technological catch-up? We study China's Self-Strengthening Movement of the late nineteenth century, when the Qing state invested in military industry, technical education, and the study of foreign technology. Using new county-level data on power plants from 1904 to 1936, we document that (i) counties with stronger exposure to the movement electrified faster in the Republican era. The evidence bears most directly on (ii) the accumulation of engineering human capital, and we provide suggestive evidence pointing to (iii) an emancipation of popular thought. This logic informs how developing economies today can build the trained workforce and administrative capacity that artificial intelligence and low-carbon technologies require.</div></div><div class="paper-thumb is-cover"><img src="cliometrica-cover.jpg" alt="Cliometrica cover"></div></div>
@@ -2266,22 +2291,33 @@
         <div class="wip-grid">
         <div class="wip-item"><div class="wip-main"><div class="wip-title">The Topological Space of Robust Optimal Voting</div><div class="wip-authors">with <a class="co-author" href="https://xuanyucai.com/" target="_blank" rel="noopener">Xuanyu Cai</a><span class="co-affil">&nbsp;(City University of Macau)</span> and <a class="co-author" href="https://myungdal-wang.github.io/workinprogress.html" target="_blank" rel="noopener">Mingda Wang</a><span class="co-affil">&nbsp;(Peking University)</span></div><div class="wip-blurb">We look at the space in which robust optimal voting is defined, and ask what its topology lets a rule secure.</div></div></div>
         </div>
-        <div class="paper-section-head"><div class="paper-section-dot" style="background:var(--blue);"></div><div class="paper-section-name">Applications of Games and Economic Theory</div></div>
-        <div class="wip-blurb">I spend time with friends in the natural sciences, above all in physics, mathematics, and computer science. We ask how game theory and the theorems and tools of economics work there, how empirical methods can settle questions in the natural sciences, and which phenomena they explain. This is a hobby.</div>
-        <div class="paper-sub-head"><div class="paper-sub-name">Working Papers</div></div>
+        </div>
+
+        <div class="research-panel" id="panel-physics" role="tabpanel" aria-labelledby="tab-physics" tabindex="0" hidden>
+        <div class="wip-blurb">I spend time with friends in physics and mathematics, asking how the theorems and tools of economics work there: which physical systems settle into an equilibrium a game theorist would recognise, and how empirical methods can settle questions the theory leaves open. This is a hobby.</div>
+        <div class="paper-section-head"><div class="paper-section-dot" style="background:var(--blue);"></div><div class="paper-section-name">Working Papers</div></div>
         <div class="paper-stack">
         <div class="paper-card st-review"><div class="paper-main"><div class="paper-top"><span class="paper-num">01</span><span class="badge review">Under Review</span></div><div class="paper-title">Half-Integer Topological Charge and Phase Slips in Cosmic Filaments</div><div class="paper-authors">with <a class="co-author" href="https://xuanyucai.com/" target="_blank" rel="noopener">Xuanyu Cai</a><span class="co-affil">&nbsp;(City University of Macau)</span></div><button type="button" class="abs-toggle link-button" aria-expanded="false" aria-controls="abs-5"></button><div class="abs-body" id="abs-5">The mean axial vorticity across a cosmic filament's cross section can vanish while a quadrupolar vorticity pattern persists. We assign this pattern a topological charge <span class="math"><i>Q</i> = <i>Tw</i> + <i>Wr</i></span>, the sum of the twist of its transverse axis and the writhe of the filament spine, and prove that it is half-integer, frame-independent, and conserved under smooth evolution. The charge slips by half a unit only when the quadrupole moment vanishes, with the sign fixed by the winding index of the zero. In the Virgo GIF <span class="math">&Lambda;CDM</span> simulation we find that (i) one tracked loop retains <span class="math"><i>Q</i> = &minus;1/2</span> over <span class="math">3.9 Gyr</span>; (ii) two further loops undergo opposite half-unit slips that persist under grid refinement; and (iii) velocity-dispersion stress is the largest local source at both events, isotropic stress dominating one and traceless stress the other. The charge thus connects the global winding of a filament to the local stresses that change it.</div></div></div>
         <div class="paper-card st-review"><div class="paper-main"><div class="paper-top"><span class="paper-num">02</span><span class="badge review">Under Review</span></div><div class="paper-title">Toric-code parity game: quantum advantage, depth certification, and loss tolerance</div><div class="paper-authors">with <a class="co-author" href="https://xuanyucai.com/" target="_blank" rel="noopener">Xuanyu Cai</a><span class="co-affil">&nbsp;(City University of Macau)</span></div><button type="button" class="abs-toggle link-button" aria-expanded="false" aria-controls="abs-13"></button><div class="abs-body" id="abs-13">The toric code is defined by local stabilizers, yet its ground states store a global parity that no proper subset of parties can read. We show that this correlation beats every classical strategy with shared randomness in a costly task where teams with private inputs flip a shared register without communicating. (i) On closed surfaces of even genus <span class="math"><i>g</i></span>, three teams per handle win with certainty and keep an advantage up to costs scaling as <span class="math">1/(3<i>g</i>)</span>, although every proper subset of their outputs stays uniform. (ii) Shallow preparations attain only the classical value, so excess score certifies a preparation depth growing with the separation of logical loops. (iii) Announced erasures below one third leave a positive gap after rerouting all logical loops. (iv) Under phase noise, syndrome recovery outperforms direct measurements on an unencoded GHZ state. Topological order thus turns global parity into a loss-tolerant resource.</div></div></div>
         </div>
-        <div class="paper-sub-head"><div class="paper-sub-name">Work in Progress</div></div>
+        <div class="paper-section-head"><div class="paper-section-dot" style="background:var(--blue);"></div><div class="paper-section-name">Work in Progress</div></div>
         <div class="wip-grid">
-        <div class="wip-item"><div class="wip-main"><div class="wip-title">Games, Networks and Reinforcement Learning</div><div class="wip-blurb">I work on game theory, on complex networks, and on what reinforcement learning does once agents learn inside a game rather than against a fixed environment.</div></div></div>
-        <div class="wip-item"><div class="wip-main"><div class="wip-title">Topology and Polytopes</div><div class="wip-blurb">I care about topology and about polytopes, and about what those two languages together let us say about games and about the shape of equilibrium sets.</div></div></div>
-        <div class="wip-item"><div class="wip-main"><div class="wip-title">Economic Principles and Tools in Physics</div><div class="wip-blurb">I care about how the principles and tools of economics carry over to physics, and about the physical phenomena they explain once equilibrium and incentives enter the account.</div></div></div>
+        <div class="wip-item"><div class="wip-main"><div class="wip-title">Games in Physics</div><div class="wip-blurb">I ask which physical systems are, in a precise sense, playing a game: when a relaxation to equilibrium is a best-response dynamic, what the potential of a potential game corresponds to thermodynamically, and whether solution concepts from game theory predict the configuration a frustrated system settles into. Spin glasses, driven steady states, and the statistical mechanics of learning are the settings I keep returning to.</div></div></div>
+        <div class="wip-item"><div class="wip-main"><div class="wip-title">Computational Problems on Complex Networks</div><div class="wip-blurb">I care about the problems that turn hard once a graph is large and irregular: community detection under a stated null model, percolation and contagion thresholds on empirical topologies, and how much of an answer survives when only part of the network is observed. I am interested in where the computational cost actually sits, and which of these questions remain tractable at the scale real data reach.</div></div></div>
         </div>
-        <div class="paper-section-head"><div class="paper-section-dot" style="background:var(--blue);"></div><div class="paper-section-name">Computer Science</div></div>
-        <div class="wip-blurb">We study mechanism design in AI and the broader questions around it, so we go to computer science conferences to see how the field frames them.</div>
-        <div class="paper-part-head" style="--part-accent:var(--accent);"><div class="paper-part-dot" style="background:var(--accent);"></div><div class="paper-part-info"><div class="paper-part-name">Undergraduate Publications</div></div></div>
+        </div>
+
+        <div class="research-panel" id="panel-computer-science" role="tabpanel" aria-labelledby="tab-computer-science" tabindex="0" hidden>
+        <div class="wip-blurb">I study mechanism design in AI and the questions around it, and I go to computer science conferences to see how the field frames them. What follows is work in progress, set down as the questions rather than the answers.</div>
+        <div class="paper-section-head"><div class="paper-section-dot" style="background:var(--blue);"></div><div class="paper-section-name">Work in Progress</div></div>
+        <div class="wip-grid">
+        <div class="wip-item"><div class="wip-main"><div class="wip-title">Protocol Design in Blockchain</div><div class="wip-blurb">I care about the protocol layer rather than the token: how a chain should price its blockspace when validators can reorder, what proposer-builder separation does to the incentives of the two sides it separates, and how a bridge should settle when neither chain can see the other. The recurring question is whether a mechanism that is sound on paper survives an adversary that can be a block.</div></div></div>
+        <div class="wip-item"><div class="wip-main"><div class="wip-title">Collaboration among Multiple Agents</div><div class="wip-blurb">I ask how several agents should divide a task when each knows only part of it: who commits first, how a team verifies a claim that no single member can check alone, and when communication costs more than the duplication it saves. The aim is a model of team structure that predicts which tasks one agent should keep and which it should hand to a group.</div></div></div>
+        <div class="wip-item"><div class="wip-main"><div class="wip-title">How to Use the Advice an AI Gives</div><div class="wip-blurb">I ask how a decision maker should act on advice from a model whose competence she cannot inspect: when to ask again, when to ask a different model, and how much weight the confidence the model reports deserves. The question is not whether the advice is accurate in general, but how a user who still holds her own beliefs should combine the two.</div></div></div>
+        </div>
+        </div>
+
+        <div class="paper-part-head" style="--part-accent:var(--accent);margin-top:64px;"><div class="paper-part-dot" style="background:var(--accent);"></div><div class="paper-part-info"><div class="paper-part-name">Undergraduate Publications</div></div></div>
 
         <div class="pubs-list">
         <div class="pub-row"><div class="pub-cover"><img src="ehb-cover.jpg" alt="Economics &amp; Human Biology cover"></div><span class="pub-year">2026</span><div class="pub-info"><div class="pub-title">Cold Winter, Desperate Heart: Experience of the Great Famine and Drinks</div><div class="pub-authors">with <span class="co-author">Zixin Ai</span>, <span class="co-author">Baoliu Liu</span>, <a class="co-author" href="https://lfm097384.github.io/liufengming.me/" target="_blank" rel="noopener">Fengming Liu</a>, <span class="co-author">Jing Tian</span> and <span class="co-author">Shun Wang</span></div><div class="pub-venue">Economics &amp; Human Biology</div><div class="pub-meta"><span class="abs">ABS 2★</span><span class="abdc">ABDC A</span><span class="jif">IF 1.8</span><span class="casq">CAS Tier 3</span><a class="pub-doi" href="https://doi.org/10.1016/j.ehb.2026.101619" target="_blank" rel="noopener">DOI ↗</a></div></div></div>
@@ -2332,7 +2368,7 @@
 </section>
     </div>
   </main>
-  <footer class="site-footer">Last updated 16 October 2026</footer>
+  <footer class="site-footer">Last updated 3 December 2026</footer>
   <script>
 (function(){
   var root=document.documentElement, KEY='shu-theme-preference';
@@ -2390,6 +2426,29 @@
       }
     });
   }
+
+  var tabs=[].slice.call(document.querySelectorAll('.research-tab'));
+  function selectTab(tab,focus){
+    tabs.forEach(function(t){
+      var on=t===tab, panel=document.getElementById(t.getAttribute('aria-controls'));
+      t.setAttribute('aria-selected',on?'true':'false');
+      t.tabIndex=on?0:-1;
+      if(panel){ panel.hidden=!on; }
+    });
+    if(focus) tab.focus();
+  }
+  tabs.forEach(function(t){
+    t.tabIndex=t.getAttribute('aria-selected')==='true'?0:-1;
+    t.addEventListener('click',function(){ selectTab(t,false); });
+    t.addEventListener('keydown',function(e){
+      var i=tabs.indexOf(t), j=-1;
+      if(e.key==='ArrowRight'||e.key==='Right') j=(i+1)%tabs.length;
+      else if(e.key==='ArrowLeft'||e.key==='Left') j=(i-1+tabs.length)%tabs.length;
+      else if(e.key==='Home') j=0;
+      else if(e.key==='End') j=tabs.length-1;
+      if(j>-1){ e.preventDefault(); selectTab(tabs[j],true); }
+    });
+  });
 
   var links=[].slice.call(document.querySelectorAll('.profile-nav a')), secs=links.map(function(a){
     return document.getElementById(a.getAttribute('href').slice(1));
