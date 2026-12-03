@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" role="img" aria-label="A neoclassical bank facade with a coin set in its pediment">
+  <rect width="900" height="600" fill="#f4eee2"/>
+  <circle cx="450" cy="305" r="248" fill="#ece5d5" opacity="0.55"/>
+  <ellipse cx="450" cy="507" rx="272" ry="8" fill="#ddd4c2"/>
+  <g fill="#f8f4ea" stroke="#2f2b26" stroke-width="4" stroke-linejoin="round">
+    <path d="M162 504V486h20v-18h20v-18h496v18h20v18h20v18z"/>
+    <path d="M212 290h56v16h-8v130h8v14h-56v-14h8V306h-8z"/>
+    <path d="M352 290h56v16h-8v130h8v14h-56v-14h8V306h-8z"/>
+    <path d="M492 290h56v16h-8v130h8v14h-56v-14h8V306h-8z"/>
+    <path d="M632 290h56v16h-8v130h8v14h-56v-14h8V306h-8z"/>
+    <path d="M204 246h492v44H204z"/>
+    <path d="M450 130L190 246h520z"/>
+  </g>
+  <path d="M450 160L216 238h468z" fill="#e7dfcd"/>
+  <path d="M204 268h492" stroke="#2f2b26" stroke-width="2.5" opacity="0.35"/>
+  <mask id="hole">
+    <rect width="900" height="600" fill="#fff"/>
+    <rect x="441" y="190" width="18" height="18" fill="#000"/>
+  </mask>
+  <circle cx="450" cy="199" r="30" fill="#8c2f39" mask="url(#hole)"/>
+</svg>
