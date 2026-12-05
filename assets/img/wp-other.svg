@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 506" width="900" height="506" role="img" aria-label="A puzzle piece with an ellipsis, set beside the outline of another">
+  <rect width="900" height="506" fill="#f4eee2"/>
+  <circle cx="450" cy="253" r="206" fill="#ece5d5" opacity="0.55"/>
+  <g transform="translate(-40 -11) rotate(-7 450 260)">
+    <path d="M300 105H390A45 45 0 0 0 480 105H600V230A45 45 0 0 1 600 320V405H300Z" fill="none" stroke="#2f2b26" stroke-width="3" opacity="0.26" transform="translate(34 28)"/>
+    <path d="M300 105H390A45 45 0 0 0 480 105H600V230A45 45 0 0 1 600 320V405H300Z" fill="#f8f4ea" stroke="#2f2b26" stroke-width="5" stroke-linejoin="round"/>
+    <g fill="#8c2f39">
+      <circle cx="420" cy="255" r="10"/>
+      <circle cx="465" cy="255" r="10"/>
+      <circle cx="510" cy="255" r="10"/>
+    </g>
+  </g>
+</svg>
